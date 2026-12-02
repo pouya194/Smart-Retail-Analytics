@@ -1,0 +1,42 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private raw business data
+/sales_raw.xlsx
+
+# Generated analysis outputs
+/outputs/
+/*.png
+/*.csv
+
+# Local backups and generated structure listings
+/main_backup_before_insights.py
+/project_structure.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# CPI dataset - redistribution terms not verified
+/data/economic/cpi_sci.parquet

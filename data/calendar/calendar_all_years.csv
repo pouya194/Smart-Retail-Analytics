@@ -1,0 +1,546 @@
+﻿id,date,title_fa,title_en,is_holiday,categories,source_type
+1397-nowruz-1,1397-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1397-martyrdom-imam-hadi,1397-01-01,شهادت امام علی‌النقی الهادی,Martyrdom of Imam al-Hadi,True,religious,holidays
+1397-nowruz-2,1397-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1397-nowruz-3,1397-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1397-nowruz-4,1397-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1397-birthday-imam-ali,1397-01-11,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1397-islamic-republic-day,1397-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1397-sizdah-bedar,1397-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1397-mabath,1397-01-25,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1397-mid-shaaban,1397-02-12,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1397-demise-imam-khomeini,1397-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1397-khordad-15,1397-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1397-martyrdom-imam-ali,1397-03-16,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1397-eid-fitr,1397-03-25,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1397-eid-fitr-2,1397-03-26,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1397-martyrdom-imam-sadiq,1397-04-18,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1397-eid-adha,1397-05-31,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1397-eid-ghadir,1397-06-08,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1397-tasua,1397-06-28,تاسوعای حسینی,Tasua,True,religious,holidays
+1397-ashura,1397-06-29,عاشورای حسینی,Ashura,True,religious,holidays
+1397-arbaeen,1397-08-08,اربعین حسینی,Arbaeen,True,religious,holidays
+1397-demise-prophet-imam-hassan,1397-08-16,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1397-martyrdom-imam-reza,1397-08-17,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1397-martyrdom-imam-askari,1397-08-25,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1397-birthday-prophet-imam-sadiq,1397-09-04,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1397-martyrdom-fatimah,1397-11-20,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1397-islamic-revolution,1397-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1397-oil-nationalization,1397-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1397-birthday-imam-ali-esfand,1397-12-29,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1397-evt-001,1397-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1397-evt-002,1397-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1397-evt-003,1397-02-02,روز زمین پاک,,False,observance,events
+1397-evt-004,1397-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1397-evt-005,1397-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1397-evt-006,1397-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1397-evt-007,1397-03-05,روز نسیم مهر (حمایت از خانواده زندانیان),,False,observance,events
+1397-evt-008,1397-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1397-evt-009,1397-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1397-evt-010,1397-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1397-evt-011,1397-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1397-evt-012,1397-04-16,روز مالیات,,False,observance,events
+1397-evt-013,1397-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1397-evt-014,1397-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1397-evt-015,1397-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1397-evt-016,1397-04-27,اعلام پذیرش قطعنامه ۵۹۸,,False,observance,events
+1397-evt-017,1397-04-30,روز بزرگداشت آیت‌الله کاشانی,,False,observance,events
+1397-evt-018,1397-05-06,روز کارآفرینی و آموزش‌های فنی و حرفه‌ای,,False,observance,events
+1397-evt-019,1397-05-08,روز بزرگداشت شیخ اشراق,,False,observance,events
+1397-evt-020,1397-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1397-evt-021,1397-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1397-evt-022,1397-05-28,گشایش مجلس خبرگان قانون اساسی,,False,observance,events
+1397-evt-023,1397-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1397-evt-024,1397-06-10,روز بانکداری اسلامی,,False,observance,events
+1397-evt-025,1397-06-11,روز صنعت چاپ,,False,observance,events
+1397-evt-026,1397-06-12,روز بهورز,,False,observance,events
+1397-evt-027,1397-06-13,روز مردم‌شناسی,,False,observance,events
+1397-evt-028,1397-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1397-evt-029,1397-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1397-evt-030,1397-08-08,روز پدافند غیرعامل,,False,observance,events
+1397-evt-031,1397-08-13,تبعید امام خمینی به ترکیه,,False,observance,events
+1397-evt-032,1397-08-18,روز کیفیت,,False,observance,events
+1397-evt-033,1397-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1397-evt-034,1397-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1397-evt-035,1397-09-11,شهادت میرزا کوچک‌خان جنگلی,,False,observance,events
+1397-evt-036,1397-09-13,روز بیمه,,False,observance,events
+1397-evt-037,1397-09-16,روز دانشجو,,False,observance,events
+1397-evt-038,1397-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1397-evt-039,1397-09-29,روز تجلیل از شهید تندگویان,,False,observance,events
+1397-evt-040,1397-10-03,روز ثبت احوال,,False,observance,events
+1397-evt-041,1397-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1397-evt-042,1397-10-08,روز صنعت پتروشیمی,,False,observance,events
+1397-evt-043,1397-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1397-evt-044,1397-10-17,روز کشف حجاب رضاخانی؛ بزرگداشت خواجوی کرمانی,,False,observance,events
+1397-evt-045,1397-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1397-evt-046,1397-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1397-evt-047,1397-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1397-evt-048,1397-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1397-evt-049,1397-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1397-evt-050,1397-12-25,بمباران شیمیایی حلبچه,,False,observance,events
+1398-nowruz-1,1398-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1398-nowruz-2,1398-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1398-nowruz-3,1398-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1398-nowruz-4,1398-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1398-islamic-republic-day,1398-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1398-sizdah-bedar,1398-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1398-mabath,1398-01-14,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1398-mid-shaaban,1398-02-01,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1398-martyrdom-imam-ali,1398-03-05,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1398-demise-imam-khomeini,1398-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1398-khordad-15,1398-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1398-eid-fitr,1398-03-15,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1398-eid-fitr-2,1398-03-16,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1398-martyrdom-imam-sadiq,1398-04-08,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1398-eid-adha,1398-05-21,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1398-eid-ghadir,1398-05-29,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1398-tasua,1398-06-18,تاسوعای حسینی,Tasua,True,religious,holidays
+1398-ashura,1398-06-19,عاشورای حسینی,Ashura,True,religious,holidays
+1398-arbaeen,1398-07-27,اربعین حسینی,Arbaeen,True,religious,holidays
+1398-demise-prophet-imam-hassan,1398-08-05,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1398-martyrdom-imam-reza,1398-08-07,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1398-martyrdom-imam-askari,1398-08-15,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1398-birthday-prophet-imam-sadiq,1398-08-24,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1398-martyrdom-fatimah,1398-11-09,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1398-islamic-revolution,1398-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1398-birthday-imam-ali,1398-12-18,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1398-oil-nationalization,1398-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1398-evt-001,1398-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1398-evt-002,1398-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1398-evt-003,1398-02-02,روز زمین پاک,,False,observance,events
+1398-evt-004,1398-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1398-evt-005,1398-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1398-evt-006,1398-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1398-evt-007,1398-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1398-evt-008,1398-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1398-evt-009,1398-03-30,شهادت زائران حرم رضوی,,False,observance,events
+1398-evt-010,1398-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1398-evt-011,1398-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1398-evt-012,1398-04-14,روز شهرداری و دهیاری,,False,observance,events
+1398-evt-013,1398-04-16,روز مالیات,,False,observance,events
+1398-evt-014,1398-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1398-evt-015,1398-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1398-evt-016,1398-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1398-evt-017,1398-04-27,اعلام پذیرش قطعنامه ۵۹۸,,False,observance,events
+1398-evt-018,1398-04-30,روز بزرگداشت آیت‌الله کاشانی,,False,observance,events
+1398-evt-019,1398-05-06,روز کارآفرینی و آموزش‌های فنی و حرفه‌ای,,False,observance,events
+1398-evt-020,1398-05-08,روز بزرگداشت شیخ اشراق,,False,observance,events
+1398-evt-021,1398-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1398-evt-022,1398-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1398-evt-023,1398-05-28,گشایش مجلس خبرگان قانون اساسی,,False,observance,events
+1398-evt-024,1398-05-31,روز صنعت دفاعی,,False,observance,events
+1398-evt-025,1398-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1398-evt-026,1398-06-10,روز بانکداری اسلامی,,False,observance,events
+1398-evt-027,1398-06-11,روز صنعت چاپ,,False,observance,events
+1398-evt-028,1398-06-12,روز بهورز,,False,observance,events
+1398-evt-029,1398-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1398-evt-030,1398-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1398-evt-031,1398-08-08,روز پدافند غیرعامل,,False,observance,events
+1398-evt-032,1398-08-13,تبعید امام خمینی به ترکیه,,False,observance,events
+1398-evt-033,1398-08-18,روز کیفیت,,False,observance,events
+1398-evt-034,1398-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1398-evt-035,1398-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1398-evt-036,1398-09-11,شهادت میرزا کوچک‌خان جنگلی,,False,observance,events
+1398-evt-037,1398-09-13,روز بیمه,,False,observance,events
+1398-evt-038,1398-09-16,روز دانشجو,,False,observance,events
+1398-evt-039,1398-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1398-evt-040,1398-10-03,روز ثبت احوال,,False,observance,events
+1398-evt-041,1398-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1398-evt-042,1398-10-08,روز صنعت پتروشیمی,,False,observance,events
+1398-evt-043,1398-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1398-evt-044,1398-10-17,روز کشف حجاب رضاخانی,,False,observance,events
+1398-evt-045,1398-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1398-evt-046,1398-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1398-evt-047,1398-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1398-evt-048,1398-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1398-evt-049,1398-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1398-evt-050,1398-12-25,بمباران شیمیایی حلبچه,,False,observance,events
+1399-nowruz-1,1399-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1399-nowruz-2,1399-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1399-mabath-1,1399-01-03,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1399-nowruz-3,1399-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1399-nowruz-4,1399-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1399-islamic-republic-day,1399-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1399-sizdah-bedar,1399-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1399-mid-shaaban,1399-01-21,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1399-martyrdom-imam-ali,1399-02-26,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1399-eid-fitr,1399-03-04,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1399-eid-fitr-2,1399-03-05,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1399-demise-imam-khomeini,1399-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1399-khordad-15,1399-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1399-martyrdom-imam-sadiq,1399-03-28,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1399-eid-adha,1399-05-10,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1399-eid-ghadir,1399-05-18,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1399-tasua,1399-06-08,تاسوعای حسینی,Tasua,True,religious,holidays
+1399-ashura,1399-06-09,عاشورای حسینی,Ashura,True,religious,holidays
+1399-arbaeen,1399-07-17,اربعین حسینی,Arbaeen,True,religious,holidays
+1399-demise-prophet-imam-hassan,1399-07-25,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1399-martyrdom-imam-reza,1399-07-26,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1399-martyrdom-imam-askari,1399-08-04,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1399-birthday-prophet-imam-sadiq,1399-08-13,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1399-martyrdom-fatimah,1399-10-28,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1399-islamic-revolution,1399-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1399-birthday-imam-ali,1399-12-07,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1399-mabath-2,1399-12-21,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1399-oil-nationalization,1399-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1399-evt-001,1399-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1399-evt-002,1399-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1399-evt-003,1399-02-02,روز زمین پاک,,False,observance,events
+1399-evt-004,1399-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1399-evt-005,1399-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1399-evt-006,1399-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1399-evt-007,1399-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1399-evt-008,1399-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1399-evt-009,1399-03-30,شهادت زائران حرم رضوی,,False,observance,events
+1399-evt-010,1399-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1399-evt-011,1399-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1399-evt-012,1399-04-14,روز شهرداری و دهیاری,,False,observance,events
+1399-evt-013,1399-04-16,روز مالیات,,False,observance,events
+1399-evt-014,1399-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1399-evt-015,1399-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1399-evt-016,1399-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1399-evt-017,1399-04-27,اعلام پذیرش قطعنامه ۵۹۸,,False,observance,events
+1399-evt-018,1399-04-30,روز بزرگداشت آیت‌الله کاشانی,,False,observance,events
+1399-evt-019,1399-05-06,روز کارآفرینی و آموزش‌های فنی و حرفه‌ای,,False,observance,events
+1399-evt-020,1399-05-08,روز بزرگداشت شیخ اشراق,,False,observance,events
+1399-evt-021,1399-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1399-evt-022,1399-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1399-evt-023,1399-05-28,گشایش مجلس خبرگان قانون اساسی,,False,observance,events
+1399-evt-024,1399-05-31,روز صنعت دفاعی,,False,observance,events
+1399-evt-025,1399-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1399-evt-026,1399-06-10,روز بانکداری اسلامی,,False,observance,events
+1399-evt-027,1399-06-11,روز صنعت چاپ,,False,observance,events
+1399-evt-028,1399-06-12,روز بهورز,,False,observance,events
+1399-evt-029,1399-06-13,روز مردم‌شناسی,,False,observance,events
+1399-evt-030,1399-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1399-evt-031,1399-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1399-evt-032,1399-08-08,روز پدافند غیرعامل,,False,observance,events
+1399-evt-033,1399-08-18,روز کیفیت,,False,observance,events
+1399-evt-034,1399-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1399-evt-035,1399-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1399-evt-036,1399-09-11,شهادت میرزا کوچک‌خان جنگلی,,False,observance,events
+1399-evt-037,1399-09-13,روز بیمه,,False,observance,events
+1399-evt-038,1399-09-16,روز دانشجو,,False,observance,events
+1399-evt-039,1399-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1399-evt-040,1399-09-26,روز حمل و نقل و رانندگان,,False,observance,events
+1399-evt-041,1399-09-29,روز تجلیل از شهید تندگویان,,False,observance,events
+1399-evt-042,1399-10-03,روز ثبت احوال,,False,observance,events
+1399-evt-043,1399-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1399-evt-044,1399-10-08,روز صنعت پتروشیمی,,False,observance,events
+1399-evt-045,1399-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1399-evt-046,1399-10-17,روز کشف حجاب رضاخانی,,False,observance,events
+1399-evt-047,1399-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1399-evt-048,1399-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1399-evt-049,1399-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1399-evt-050,1399-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1399-evt-051,1399-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1399-evt-052,1399-12-25,بمباران شیمیایی حلبچه,,False,observance,events
+1400-nowruz-1,1400-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1400-nowruz-2,1400-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1400-nowruz-3,1400-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1400-nowruz-4,1400-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1400-mid-shaaban-1,1400-01-09,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1400-islamic-republic-day,1400-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1400-sizdah-bedar,1400-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1400-martyrdom-imam-ali,1400-02-14,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1400-eid-fitr,1400-02-23,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1400-eid-fitr-2,1400-02-24,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1400-demise-imam-khomeini,1400-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1400-khordad-15,1400-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1400-martyrdom-imam-sadiq,1400-03-16,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1400-eid-adha,1400-04-30,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1400-eid-ghadir,1400-05-07,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1400-tasua,1400-05-27,تاسوعای حسینی,Tasua,True,religious,holidays
+1400-ashura,1400-05-28,عاشورای حسینی,Ashura,True,religious,holidays
+1400-arbaeen,1400-07-05,اربعین حسینی,Arbaeen,True,religious,holidays
+1400-demise-prophet-imam-hassan,1400-07-13,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1400-martyrdom-imam-reza,1400-07-15,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1400-martyrdom-imam-askari,1400-07-23,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1400-birthday-prophet-imam-sadiq,1400-08-02,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1400-martyrdom-fatimah,1400-10-16,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1400-islamic-revolution,1400-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1400-birthday-imam-ali,1400-11-26,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1400-mabath,1400-12-10,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1400-mid-shaaban-2,1400-12-27,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1400-oil-nationalization,1400-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1400-evt-001,1400-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1400-evt-002,1400-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1400-evt-003,1400-02-02,روز زمین پاک,,False,observance,events
+1400-evt-004,1400-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1400-evt-005,1400-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1400-evt-006,1400-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1400-evt-007,1400-03-05,روز نسیم مهر,,False,observance,events
+1400-evt-008,1400-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1400-evt-009,1400-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1400-evt-010,1400-03-30,شهادت زائران حرم رضوی,,False,observance,events
+1400-evt-011,1400-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1400-evt-012,1400-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1400-evt-013,1400-04-14,روز شهرداری و دهیاری,,False,observance,events
+1400-evt-014,1400-04-16,روز مالیات,,False,observance,events
+1400-evt-015,1400-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1400-evt-016,1400-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1400-evt-017,1400-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1400-evt-018,1400-04-27,اعلام پذیرش قطعنامه ۵۹۸,,False,observance,events
+1400-evt-019,1400-05-06,روز کارآفرینی و آموزش‌های فنی و حرفه‌ای,,False,observance,events
+1400-evt-020,1400-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1400-evt-021,1400-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1400-evt-022,1400-05-31,روز صنعت دفاعی,,False,observance,events
+1400-evt-023,1400-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1400-evt-024,1400-06-10,روز بانکداری اسلامی,,False,observance,events
+1400-evt-025,1400-06-11,روز صنعت چاپ,,False,observance,events
+1400-evt-026,1400-06-12,روز بهورز,,False,observance,events
+1400-evt-027,1400-06-13,روز مردم‌شناسی,,False,observance,events
+1400-evt-028,1400-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1400-evt-029,1400-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1400-evt-030,1400-08-08,روز پدافند غیرعامل,,False,observance,events
+1400-evt-031,1400-08-13,تبعید امام خمینی به ترکیه,,False,observance,events
+1400-evt-032,1400-08-18,روز کیفیت,,False,observance,events
+1400-evt-033,1400-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1400-evt-034,1400-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1400-evt-035,1400-09-11,شهادت میرزا کوچک‌خان جنگلی,,False,observance,events
+1400-evt-036,1400-09-13,روز بیمه,,False,observance,events
+1400-evt-037,1400-09-16,روز دانشجو,,False,observance,events
+1400-evt-038,1400-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1400-evt-039,1400-09-26,روز حمل و نقل و رانندگان,,False,observance,events
+1400-evt-040,1400-09-29,روز تجلیل از شهید تندگویان,,False,observance,events
+1400-evt-041,1400-10-03,روز ثبت احوال,,False,observance,events
+1400-evt-042,1400-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1400-evt-043,1400-10-08,روز صنعت پتروشیمی,,False,observance,events
+1400-evt-044,1400-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1400-evt-045,1400-10-17,روز کشف حجاب رضاخانی,,False,observance,events
+1400-evt-046,1400-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1400-evt-047,1400-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1400-evt-048,1400-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1400-evt-049,1400-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1400-evt-050,1400-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1400-evt-051,1400-12-25,بمباران شیمیایی حلبچه,,False,observance,events
+1401-nowruz-1,1401-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1401-nowruz-2,1401-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1401-nowruz-3,1401-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1401-nowruz-4,1401-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1401-islamic-republic-day,1401-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1401-sizdah-bedar,1401-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1401-martyrdom-imam-ali,1401-02-03,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1401-eid-fitr,1401-02-12,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1401-eid-fitr-2,1401-02-13,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1401-martyrdom-imam-sadiq,1401-03-05,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1401-demise-imam-khomeini,1401-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1401-khordad-15,1401-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1401-eid-adha,1401-04-19,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1401-eid-ghadir,1401-04-27,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1401-tasua,1401-05-16,تاسوعای حسینی,Tasua,True,religious,holidays
+1401-ashura,1401-05-17,عاشورای حسینی,Ashura,True,religious,holidays
+1401-arbaeen,1401-06-26,اربعین حسینی,Arbaeen,True,religious,holidays
+1401-demise-prophet-imam-hassan,1401-07-03,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1401-martyrdom-imam-reza,1401-07-05,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1401-martyrdom-imam-askari,1401-07-13,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1401-birthday-prophet-imam-sadiq,1401-07-22,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1401-martyrdom-fatimah,1401-10-06,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1401-birthday-imam-ali,1401-11-15,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1401-islamic-revolution,1401-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1401-mabath,1401-11-29,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1401-mid-shaaban,1401-12-17,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1401-oil-nationalization,1401-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1401-evt-001,1401-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1401-evt-002,1401-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1401-evt-003,1401-02-02,روز زمین پاک,,False,observance,events
+1401-evt-004,1401-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1401-evt-005,1401-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1401-evt-006,1401-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1401-evt-007,1401-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1401-evt-008,1401-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1401-evt-009,1401-03-30,شهادت زائران حرم رضوی,,False,observance,events
+1401-evt-010,1401-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1401-evt-011,1401-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1401-evt-012,1401-04-14,روز شهرداری و دهیاری,,False,observance,events
+1401-evt-013,1401-04-16,روز مالیات,,False,observance,events
+1401-evt-014,1401-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1401-evt-015,1401-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1401-evt-016,1401-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1401-evt-017,1401-04-30,روز بزرگداشت آیت‌الله کاشانی,,False,observance,events
+1401-evt-018,1401-05-06,روز کارآفرینی و آموزش‌های فنی و حرفه‌ای,,False,observance,events
+1401-evt-019,1401-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1401-evt-020,1401-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1401-evt-021,1401-05-28,گشایش مجلس خبرگان قانون اساسی,,False,observance,events
+1401-evt-022,1401-05-31,روز صنعت دفاعی,,False,observance,events
+1401-evt-023,1401-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1401-evt-024,1401-06-10,روز بانکداری اسلامی,,False,observance,events
+1401-evt-025,1401-06-11,روز صنعت چاپ,,False,observance,events
+1401-evt-026,1401-06-12,روز بهورز,,False,observance,events
+1401-evt-027,1401-06-13,روز مردم‌شناسی,,False,observance,events
+1401-evt-028,1401-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1401-evt-029,1401-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1401-evt-030,1401-08-08,روز پدافند غیرعامل,,False,observance,events
+1401-evt-031,1401-08-13,تبعید امام خمینی به ترکیه,,False,observance,events
+1401-evt-032,1401-08-18,روز کیفیت,,False,observance,events
+1401-evt-033,1401-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1401-evt-034,1401-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1401-evt-035,1401-09-13,روز بیمه,,False,observance,events
+1401-evt-036,1401-09-16,روز دانشجو,,False,observance,events
+1401-evt-037,1401-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1401-evt-038,1401-09-26,روز حمل و نقل و رانندگان,,False,observance,events
+1401-evt-039,1401-09-29,روز تجلیل از شهید تندگویان,,False,observance,events
+1401-evt-040,1401-10-03,روز ثبت احوال,,False,observance,events
+1401-evt-041,1401-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1401-evt-042,1401-10-08,روز صنعت پتروشیمی,,False,observance,events
+1401-evt-043,1401-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1401-evt-044,1401-10-17,روز کشف حجاب رضاخانی,,False,observance,events
+1401-evt-045,1401-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1401-evt-046,1401-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1401-evt-047,1401-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1401-evt-048,1401-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1401-evt-049,1401-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1401-evt-050,1401-12-25,بمباران شیمیایی حلبچه,,False,observance,events
+1402-nowruz-1,1402-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1402-nowruz-2,1402-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1402-nowruz-3,1402-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1402-nowruz-4,1402-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1402-islamic-republic-day,1402-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1402-sizdah-bedar,1402-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1402-martyrdom-imam-ali,1402-01-23,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1402-eid-fitr,1402-02-02,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1402-eid-fitr-2,1402-02-03,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1402-martyrdom-imam-sadiq,1402-02-26,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1402-demise-imam-khomeini,1402-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1402-khordad-15,1402-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1402-eid-adha,1402-04-08,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1402-eid-ghadir,1402-04-16,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1402-tasua,1402-05-05,تاسوعای حسینی,Tasua,True,religious,holidays
+1402-ashura,1402-05-06,عاشورای حسینی,Ashura,True,religious,holidays
+1402-arbaeen,1402-06-15,اربعین حسینی,Arbaeen,True,religious,holidays
+1402-demise-prophet-imam-hassan,1402-06-23,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1402-martyrdom-imam-reza,1402-06-25,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1402-martyrdom-imam-askari,1402-07-02,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1402-birthday-prophet-imam-sadiq,1402-07-11,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1402-martyrdom-fatimah,1402-09-26,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1402-birthday-imam-ali,1402-11-05,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1402-mabath,1402-11-19,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1402-islamic-revolution,1402-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1402-mid-shaaban,1402-12-06,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1402-oil-nationalization,1402-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1402-evt-001,1402-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1402-evt-002,1402-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1402-evt-003,1402-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1402-evt-004,1402-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1402-evt-005,1402-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1402-evt-006,1402-03-05,روز نسیم مهر,,False,observance,events
+1402-evt-007,1402-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1402-evt-008,1402-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1402-evt-009,1402-03-30,شهادت زائران حرم رضوی,,False,observance,events
+1402-evt-010,1402-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1402-evt-011,1402-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1402-evt-012,1402-04-14,روز شهرداری و دهیاری,,False,observance,events
+1402-evt-013,1402-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1402-evt-014,1402-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1402-evt-015,1402-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1402-evt-016,1402-04-27,اعلام پذیرش قطعنامه ۵۹۸,,False,observance,events
+1402-evt-017,1402-04-30,روز بزرگداشت آیت‌الله کاشانی,,False,observance,events
+1402-evt-018,1402-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1402-evt-019,1402-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1402-evt-020,1402-05-28,گشایش مجلس خبرگان قانون اساسی,,False,observance,events
+1402-evt-021,1402-05-31,روز صنعت دفاعی,,False,observance,events
+1402-evt-022,1402-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1402-evt-023,1402-06-10,روز بانکداری اسلامی,,False,observance,events
+1402-evt-024,1402-06-11,روز صنعت چاپ,,False,observance,events
+1402-evt-025,1402-06-12,روز بهورز,,False,observance,events
+1402-evt-026,1402-06-13,روز مردم‌شناسی,,False,observance,events
+1402-evt-027,1402-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1402-evt-028,1402-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1402-evt-029,1402-08-08,روز پدافند غیرعامل,,False,observance,events
+1402-evt-030,1402-08-13,تبعید امام خمینی به ترکیه,,False,observance,events
+1402-evt-031,1402-08-18,روز کیفیت,,False,observance,events
+1402-evt-032,1402-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1402-evt-033,1402-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1402-evt-034,1402-09-13,روز بیمه,,False,observance,events
+1402-evt-035,1402-09-16,روز دانشجو,,False,observance,events
+1402-evt-036,1402-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1402-evt-037,1402-09-29,روز تجلیل از شهید تندگویان,,False,observance,events
+1402-evt-038,1402-10-03,روز ثبت احوال,,False,observance,events
+1402-evt-039,1402-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1402-evt-040,1402-10-08,روز صنعت پتروشیمی,,False,observance,events
+1402-evt-041,1402-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1402-evt-042,1402-10-17,روز کشف حجاب رضاخانی,,False,observance,events
+1402-evt-043,1402-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1402-evt-044,1402-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1402-evt-045,1402-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1402-evt-046,1402-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1402-evt-047,1402-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1402-evt-048,1402-12-25,بمباران شیمیایی حلبچه,,False,observance,events
+1403-nowruz-1,1403-01-01,آغاز نوروز,Nowruz,True,"national, nowruz",holidays
+1403-nowruz-2,1403-01-02,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1403-nowruz-3,1403-01-03,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1403-nowruz-4,1403-01-04,عید نوروز,Nowruz,True,"national, nowruz",holidays
+1403-islamic-republic-day,1403-01-12,روز جمهوری اسلامی ایران,Islamic Republic Day,True,national,holidays
+1403-martyrdom-imam-ali,1403-01-13,شهادت حضرت علی,Martyrdom of Imam Ali,True,religious,holidays
+1403-sizdah-bedar,1403-01-13,روز طبیعت (سیزده‌به‌در),Nature Day (Sizdah Bedar),True,"national, nowruz",holidays
+1403-eid-fitr,1403-01-22,عید سعید فطر,Eid al-Fitr,True,religious,holidays
+1403-eid-fitr-2,1403-01-23,تعطیل به مناسبت عید سعید فطر,Holiday for Eid al-Fitr,True,religious,holidays
+1403-martyrdom-imam-sadiq,1403-02-15,شهادت امام جعفر صادق,Martyrdom of Imam Sadiq,True,religious,holidays
+1403-demise-imam-khomeini,1403-03-14,رحلت امام خمینی,Demise of Imam Khomeini,True,national,holidays
+1403-khordad-15,1403-03-15,قیام ۱۵ خرداد,15 Khordad Uprising,True,national,holidays
+1403-eid-adha,1403-03-28,عید سعید قربان,Eid al-Adha,True,religious,holidays
+1403-eid-ghadir,1403-04-05,عید سعید غدیر خم,Eid al-Ghadir,True,religious,holidays
+1403-tasua,1403-04-25,تاسوعای حسینی,Tasua,True,religious,holidays
+1403-ashura,1403-04-26,عاشورای حسینی,Ashura,True,religious,holidays
+1403-arbaeen,1403-06-04,اربعین حسینی,Arbaeen,True,religious,holidays
+1403-demise-prophet-imam-hassan,1403-06-12,رحلت رسول اکرم؛ شهادت امام حسن مجتبی,Demise of the Prophet; Martyrdom of Imam Hassan,True,religious,holidays
+1403-martyrdom-imam-reza,1403-06-14,شهادت امام رضا,Martyrdom of Imam Reza,True,religious,holidays
+1403-martyrdom-imam-askari,1403-06-22,شهادت امام حسن عسکری و آغاز امامت حضرت ولی‌عصر,Martyrdom of Imam Askari; Beginning of the Imamate of the Mahdi,True,religious,holidays
+1403-birthday-prophet-imam-sadiq,1403-06-31,میلاد رسول اکرم و امام جعفر صادق,Birthday of the Prophet and Imam Sadiq,True,religious,holidays
+1403-martyrdom-fatimah,1403-09-15,شهادت حضرت فاطمه زهرا,Martyrdom of Fatimah,True,religious,holidays
+1403-birthday-imam-ali,1403-10-25,ولادت امام علی و روز پدر,Birthday of Imam Ali,True,religious,holidays
+1403-mabath,1403-11-09,مبعث رسول اکرم,Mab'ath,True,religious,holidays
+1403-islamic-revolution,1403-11-22,پیروزی انقلاب اسلامی,Victory of the Islamic Revolution,True,national,holidays
+1403-mid-shaaban,1403-11-26,ولادت حضرت قائم و جشن نیمه شعبان,Mid-Sha'ban,True,religious,holidays
+1403-oil-nationalization,1403-12-29,روز ملی شدن صنعت نفت ایران,Nationalization of the Oil Industry,True,national,holidays
+1403-evt-001,1403-01-15,روز ذخایر ژنتیکی و زیستی,,False,observance,events
+1403-evt-002,1403-01-19,شهادت آیت‌الله سیدمحمدباقر صدر و بنت‌الهدی,,False,observance,events
+1403-evt-003,1403-02-02,روز زمین پاک,,False,observance,events
+1403-evt-004,1403-02-10,آغاز عملیات بیت‌المقدس,,False,observance,events
+1403-evt-005,1403-02-19,روز اسناد ملی و میراث مکتوب,,False,observance,events
+1403-evt-006,1403-02-27,روز ارتباطات و روابط عمومی,,False,observance,events
+1403-evt-007,1403-03-05,روز نسیم مهر,,False,observance,events
+1403-evt-008,1403-03-07,افتتاح اولین دوره مجلس شورای اسلامی,,False,observance,events
+1403-evt-009,1403-03-20,شهادت آیت‌الله سعیدی,,False,observance,events
+1403-evt-010,1403-03-30,شهادت زائران حرم رضوی,,False,observance,events
+1403-evt-011,1403-04-10,روز آزادسازی مهران؛ بزرگداشت صائب تبریزی,,False,observance,events
+1403-evt-012,1403-04-12,روز بزرگداشت علامه امینی,,False,observance,events
+1403-evt-013,1403-04-14,روز شهرداری و دهیاری,,False,observance,events
+1403-evt-014,1403-04-16,روز مالیات,,False,observance,events
+1403-evt-015,1403-04-18,کشف توطئه کودتای نوژه,,False,observance,events
+1403-evt-016,1403-04-21,حمله به مسجد گوهرشاد,,False,observance,events
+1403-evt-017,1403-04-23,گشایش نخستین مجلس خبرگان رهبری,,False,observance,events
+1403-evt-018,1403-04-27,اعلام پذیرش قطعنامه ۵۹۸,,False,observance,events
+1403-evt-019,1403-04-30,روز بزرگداشت آیت‌الله کاشانی,,False,observance,events
+1403-evt-020,1403-05-06,روز کارآفرینی و آموزش‌های فنی و حرفه‌ای,,False,observance,events
+1403-evt-021,1403-05-11,شهادت شیخ فضل‌الله نوری,,False,observance,events
+1403-evt-022,1403-05-15,سالروز شهادت عباس بابایی,,False,observance,events
+1403-evt-023,1403-05-28,گشایش مجلس خبرگان قانون اساسی,,False,observance,events
+1403-evt-024,1403-05-31,روز صنعت دفاعی,,False,observance,events
+1403-evt-025,1403-06-03,اشغال ایران توسط متفقین,,False,observance,events
+1403-evt-026,1403-06-10,روز بانکداری اسلامی,,False,observance,events
+1403-evt-027,1403-06-11,روز صنعت چاپ,,False,observance,events
+1403-evt-028,1403-06-13,روز مردم‌شناسی,,False,observance,events
+1403-evt-029,1403-07-24,روز پیوند اولیا و مربیان,,False,observance,events
+1403-evt-030,1403-08-01,شهادت آیت‌الله مصطفی خمینی؛ روز آمار و برنامه‌ریزی,,False,observance,events
+1403-evt-031,1403-08-08,روز پدافند غیرعامل,,False,observance,events
+1403-evt-032,1403-08-13,تبعید امام خمینی به ترکیه,,False,observance,events
+1403-evt-033,1403-08-18,روز کیفیت,,False,observance,events
+1403-evt-034,1403-08-26,سالروز آزادسازی سوسنگرد,,False,observance,events
+1403-evt-035,1403-09-05,سالروز قیام مردم گرگان,,False,observance,events
+1403-evt-036,1403-09-13,روز بیمه,,False,observance,events
+1403-evt-037,1403-09-16,روز دانشجو,,False,observance,events
+1403-evt-038,1403-09-18,معرفی عراق به عنوان آغازگر جنگ,,False,observance,events
+1403-evt-039,1403-09-26,روز حمل و نقل و رانندگان,,False,observance,events
+1403-evt-040,1403-09-29,روز تجلیل از شهید تندگویان,,False,observance,events
+1403-evt-041,1403-10-03,روز ثبت احوال,,False,observance,events
+1403-evt-042,1403-10-07,شهادت آیت‌الله حسین غفاری,,False,observance,events
+1403-evt-043,1403-10-08,روز صنعت پتروشیمی,,False,observance,events
+1403-evt-044,1403-10-13,ابلاغ پیام امام خمینی به گورباچف,,False,observance,events
+1403-evt-045,1403-10-17,روز کشف حجاب رضاخانی,,False,observance,events
+1403-evt-046,1403-11-21,شکسته شدن حکومت نظامی,,False,observance,events
+1403-evt-047,1403-11-25,صدور حکم ارتداد سلمان رشدی,,False,observance,events
+1403-evt-048,1403-12-03,کودتای انگلیسی رضاخان,,False,observance,events
+1403-evt-049,1403-12-08,روز امور تربیتی؛ بزرگداشت ملاهادی سبزواری,,False,observance,events
+1403-evt-050,1403-12-09,روز حمایت از حقوق مصرف‌کنندگان,,False,observance,events
+1403-evt-051,1403-12-25,بمباران شیمیایی حلبچه,,False,observance,events
