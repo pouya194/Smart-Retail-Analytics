@@ -1,0 +1,2051 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Smart Retail Analytics Dashboard</title>
+
+<style>
+:root {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --ink: #17212b;
+    --muted: #667085;
+    --line: #e5e9ef;
+    --accent: #315b7d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.55 Segoe UI, Arial, sans-serif;
+}
+
+header {
+    padding: 28px 4vw;
+    background: #142b3b;
+    color: #fff;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 25px;
+}
+
+header p {
+    margin: 0;
+    color: #d4e0e8;
+}
+
+main {
+    padding: 22px 4vw;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 16px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+    margin: 16px 0 28px;
+}
+
+
+.insights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin: 20px 0 30px;
+}
+
+.insight-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.insight-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #374151;
+    margin-bottom: 12px;
+}
+
+.insight-description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #4b5563;
+}
+
+.insight-status {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.insight-status.positive {
+    color: #15803d;
+}
+
+.insight-status.negative {
+    color: #b91c1c;
+}
+
+.insight-status.neutral {
+    color: #6b7280;
+}
+
+.scorecard-summary {
+    margin: 16px 0;
+}
+
+.scorecard-total {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+}
+
+.scorecard-total-label {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.scorecard-total-value {
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 8px 0;
+}
+
+.scorecard-total-value span {
+    font-size: 18px;
+    color: var(--muted);
+}
+
+.scorecard-total-description {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.scorecard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin: 16px 0 28px;
+}
+
+.scorecard-item {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.scorecard-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #374151;
+    min-height: 42px;
+}
+
+.scorecard-score {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 8px 0;
+}
+
+.scorecard-score span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.scorecard-bar {
+    width: 100%;
+    height: 9px;
+    background: #e9edf2;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.scorecard-bar-fill {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 20px;
+}
+
+.scorecard-evidence {
+    color: #4b5563;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 42px;
+    margin-top: 12px;
+}
+
+.scorecard-meta {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 12px;
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+}
+.kpi-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 135px;
+}
+
+.kpi-label {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.kpi-value {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+.kpi-description {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.kpi-value.positive {
+    color: #16834a;
+}
+
+.kpi-value.negative {
+    color: #c0392b;
+}
+
+.kpi-value.neutral {
+    color: var(--ink);
+}
+
+.kpi-value.model-value {
+    font-size: 21px;
+}
+
+.panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+    overflow: auto;
+}
+
+h2 {
+    font-size: 19px;
+    margin: 26px 0 12px;
+}
+
+h3 {
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+.data-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.data-table th,
+.data-table td {
+    padding: 7px 9px;
+    border-bottom: 1px solid var(--line);
+    text-align: right;
+}
+
+.data-table th {
+    background: #eef2f6;
+    color: #263746;
+    position: sticky;
+    top: 0;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.report-text {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    color: #344054;
+}
+
+.notice {
+    background: #fff8e8;
+    border: 1px solid #f0dfb5;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 16px 0;
+    color: #694d16;
+}
+
+footer {
+    color: var(--muted);
+    padding: 20px 0;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .grid,
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Retail Analytics</h1>
+    <p>Management dashboard آ· Daily and monthly sales analytics</p>
+</header>
+
+<main>
+
+    <h2>Management KPIs</h2>
+
+
+    <section class="kpi-grid">
+
+        <div class="kpi-card">
+            <div class="kpi-label">Latest Complete Month Sales</div>
+            <div class="kpi-value">98,641.12</div>
+            <div class="kpi-description">اسفند 1403</div>
+        </div>
+
+        <div class="kpi-card">
+            <div class="kpi-label">Average Monthly Real Sales</div>
+            <div class="kpi-value">388,862.86</div>
+            <div class="kpi-description">Across all complete months</div>
+        </div>
+
+        <div class="kpi-card">
+            <div class="kpi-label">Best Sales Month</div>
+            <div class="kpi-value">892,335.13</div>
+            <div class="kpi-description">اردیبهشت 1397</div>
+        </div>
+
+        <div class="kpi-card">
+            <div class="kpi-label">Monthly Sales Change</div>
+            <div class="kpi-value negative">
+                -1.02%
+            </div>
+            <div class="kpi-description">Compared with previous complete month</div>
+        </div>
+
+        <div class="kpi-card">
+            <div class="kpi-label">Selected Forecast Model</div>
+            <div class="kpi-value model-value">SARIMA</div>
+            <div class="kpi-description">SARIMA آ· sMAPE: 5.73% آ· Folds: 12 آ· MAE: 6,173.97</div>
+        </div>
+
+        <div class="kpi-card">
+            <div class="kpi-label">Complete Months Analyzed</div>
+            <div class="kpi-value">84</div>
+            <div class="kpi-description">
+                اسفند 1403
+            </div>
+        </div>
+
+    </section>
+    
+
+<h2>Executive Insights</h2>
+
+<section class='insights-grid'><div class='insight-card'><div class='insight-title'>Best sales month</div><div class='insight-description'>اردیبهشت 1397: 892,335.13 thousand toman</div><div class='insight-status positive'>Positive</div></div><div class='insight-card'><div class='insight-title'>Weakest sales month</div><div class='insight-description'>آذر 1403: 95,531.98 thousand toman</div><div class='insight-status neutral'>Neutral</div></div><div class='insight-card'><div class='insight-title'>Latest monthly change</div><div class='insight-description'>Sales decreased by 1.02% compared with the previous complete month.</div><div class='insight-status negative'>Negative</div></div><div class='insight-card'><div class='insight-title'>Overall recent trend</div><div class='insight-description'>Recent three-month average is broadly stable (+0.17%).</div><div class='insight-status neutral'>Neutral</div></div><div class='insight-card'><div class='insight-title'>Forecast model performance</div><div class='insight-description'>SARIMA achieved the lowest backtest sMAPE of 5.73%, with MAE of 6,173.97, across 12 folds.</div><div class='insight-status neutral'>Neutral</div></div><div class='insight-card'><div class='insight-title'>Data quality</div><div class='insight-description'>No incomplete months detected in monthly history.</div><div class='insight-status positive'>Positive</div></div></section>
+<h2>Business Recommendations</h2>
+
+<div class='insights-grid'>
+                    <div class="insight-card">
+                        <div class="insight-title">
+                            Monthly sales decreased
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Evidence:</strong>
+                            Sales declined by 1.02%.
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Recommended action:</strong>
+                            Monitor sales during the next month and identify products with weaker demand.
+                        </div>
+
+                        <div class="insight-status neutral">
+                            Priority: Medium
+                        </div>
+                    </div>
+                    
+                    <div class="insight-card">
+                        <div class="insight-title">
+                            Historical strongest sales month
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Evidence:</strong>
+                            Best recorded complete month: 1397/02, with sales of 892,335.13 thousand toman.
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Recommended action:</strong>
+                            Review the products, promotions and customer behavior during this period when planning future campaigns.
+                        </div>
+
+                        <div class="insight-status neutral">
+                            Priority: Medium
+                        </div>
+                    </div>
+                    
+                    <div class="insight-card">
+                        <div class="insight-title">
+                            Historical weakest sales month
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Evidence:</strong>
+                            Weakest recorded complete month: 1403/09, with sales of 95,531.98 thousand toman.
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Recommended action:</strong>
+                            Plan targeted promotions and control inventory carefully during historically weaker periods.
+                        </div>
+
+                        <div class="insight-status neutral">
+                            Priority: Medium
+                        </div>
+                    </div>
+                    
+                    <div class="insight-card">
+                        <div class="insight-title">
+                            Several months below historical median
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Evidence:</strong>
+                            42 complete months out of 84 were below the historical median of 272,792.48 thousand toman.
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Recommended action:</strong>
+                            Identify recurring weak periods and evaluate whether targeted marketing or product changes could improve performance.
+                        </div>
+
+                        <div class="insight-status neutral">
+                            Priority: Medium
+                        </div>
+                    </div>
+                    
+                    <div class="insight-card">
+                        <div class="insight-title">
+                            Sales below the same month last year
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Evidence:</strong>
+                            Sales are down by 22.81% compared with the same month last year.
+                        </div>
+
+                        <div class="insight-description">
+                            <strong>Recommended action:</strong>
+                            Review changes in customer demand, pricing, product mix and competitive conditions.
+                        </div>
+
+                        <div class="insight-status negative">
+                            Priority: High
+                        </div>
+                    </div>
+                    </div>
+
+<h2>Business Performance Scorecard</h2>
+
+
+                    <div class="scorecard-summary">
+
+                        <div class="scorecard-total">
+                            <div class="scorecard-total-label">
+                                Overall Business Performance Score
+                            </div>
+
+                            <div class="scorecard-total-value">
+                                56.0
+                                <span>/ 100</span>
+                            </div>
+
+                            <div class="scorecard-total-description">
+                                Score coverage: 100%
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="scorecard-grid">
+                        
+                        <div class="scorecard-item">
+
+                            <div class="scorecard-title">
+                                Sales Performance
+                            </div>
+
+                            <div class="scorecard-score">
+                                20
+                                <span>/ 100</span>
+                            </div>
+
+                            <div class="scorecard-bar">
+                                <div
+                                    class="scorecard-bar-fill"
+                                    style="width: 20.0%"
+                                ></div>
+                            </div>
+
+                            <div class="scorecard-evidence">
+                                Year-over-year: -37.40%
+                            </div>
+
+                            <div class="scorecard-meta">
+                                Weight: 30%
+                                &nbsp; | &nbsp;
+                                Weighted points: 6.0
+                            </div>
+
+                        </div>
+                    
+                        <div class="scorecard-item">
+
+                            <div class="scorecard-title">
+                                Seasonally Adjusted Stability
+                            </div>
+
+                            <div class="scorecard-score">
+                                85
+                                <span>/ 100</span>
+                            </div>
+
+                            <div class="scorecard-bar">
+                                <div
+                                    class="scorecard-bar-fill"
+                                    style="width: 85.0%"
+                                ></div>
+                            </div>
+
+                            <div class="scorecard-evidence">
+                                Adjusted coefficient of variation: 0.171
+                            </div>
+
+                            <div class="scorecard-meta">
+                                Weight: 20%
+                                &nbsp; | &nbsp;
+                                Weighted points: 17.0
+                            </div>
+
+                        </div>
+                    
+                        <div class="scorecard-item">
+
+                            <div class="scorecard-title">
+                                Forecast Reliability
+                            </div>
+
+                            <div class="scorecard-score">
+                                100
+                                <span>/ 100</span>
+                            </div>
+
+                            <div class="scorecard-bar">
+                                <div
+                                    class="scorecard-bar-fill"
+                                    style="width: 100.0%"
+                                ></div>
+                            </div>
+
+                            <div class="scorecard-evidence">
+                                Best model: SARIMA; sMAPE: 5.73%
+                            </div>
+
+                            <div class="scorecard-meta">
+                                Weight: 20%
+                                &nbsp; | &nbsp;
+                                Weighted points: 20.0
+                            </div>
+
+                        </div>
+                    
+                        <div class="scorecard-item">
+
+                            <div class="scorecard-title">
+                                Data Quality
+                            </div>
+
+                            <div class="scorecard-score">
+                                55
+                                <span>/ 100</span>
+                            </div>
+
+                            <div class="scorecard-bar">
+                                <div
+                                    class="scorecard-bar-fill"
+                                    style="width: 55.0%"
+                                ></div>
+                            </div>
+
+                            <div class="scorecard-evidence">
+                                Valid days / expected days: 87.70%
+                            </div>
+
+                            <div class="scorecard-meta">
+                                Weight: 20%
+                                &nbsp; | &nbsp;
+                                Weighted points: 11.0
+                            </div>
+
+                        </div>
+                    
+                        <div class="scorecard-item">
+
+                            <div class="scorecard-title">
+                                Business Risk
+                            </div>
+
+                            <div class="scorecard-score">
+                                20
+                                <span>/ 100</span>
+                            </div>
+
+                            <div class="scorecard-bar">
+                                <div
+                                    class="scorecard-bar-fill"
+                                    style="width: 20.0%"
+                                ></div>
+                            </div>
+
+                            <div class="scorecard-evidence">
+                                Same 3 calendar months, year-over-year: -25.24%
+                            </div>
+
+                            <div class="scorecard-meta">
+                                Weight: 10%
+                                &nbsp; | &nbsp;
+                                Weighted points: 2.0
+                            </div>
+
+                        </div>
+                    
+                    </div>
+                
+<h2>Sales Volatility and Risk Analysis</h2>
+
+<p>Sales volatility analysis files have not been generated yet.</p>
+<h2>Sales Anomaly Detection</h2>
+
+<div class="panel">
+    <p class="muted">
+        Historical sales anomalies detected using robust
+        weekday-based statistical analysis.
+    </p>
+
+    <p class='muted'>Sales anomaly analysis has not been generated yet.</p>
+</div>
+<h2>Key results and forecasts</h2>
+
+    <div class="grid">
+        <section class='panel'><h3>Selected model test metrics</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>split</th>
+      <th>MAE</th>
+      <th>RMSE</th>
+      <th>R2</th>
+      <th>Bias_pred_minus_actual</th>
+      <th>WAPE_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Baseline_RollingMean7</td>
+      <td>Test</td>
+      <td>557.99</td>
+      <td>702.70</td>
+      <td>-0.08</td>
+      <td>12.73</td>
+      <td>16.16</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>Model comparison on held-out test</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>split</th>
+      <th>MAE</th>
+      <th>RMSE</th>
+      <th>R2</th>
+      <th>Bias_pred_minus_actual</th>
+      <th>WAPE_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Baseline_RollingMean7</td>
+      <td>Test</td>
+      <td>557.99</td>
+      <td>702.70</td>
+      <td>-0.08</td>
+      <td>12.73</td>
+      <td>16.16</td>
+    </tr>
+    <tr>
+      <td>Ridge</td>
+      <td>Test</td>
+      <td>885.95</td>
+      <td>1,078.84</td>
+      <td>-1.53</td>
+      <td>-670.32</td>
+      <td>25.66</td>
+    </tr>
+    <tr>
+      <td>RandomForest</td>
+      <td>Test</td>
+      <td>1,044.13</td>
+      <td>1,199.88</td>
+      <td>-2.13</td>
+      <td>997.93</td>
+      <td>30.24</td>
+    </tr>
+    <tr>
+      <td>HistGradientBoosting</td>
+      <td>Test</td>
+      <td>1,061.96</td>
+      <td>1,217.65</td>
+      <td>-2.23</td>
+      <td>1,017.78</td>
+      <td>30.75</td>
+    </tr>
+    <tr>
+      <td>ExtraTrees</td>
+      <td>Test</td>
+      <td>1,190.28</td>
+      <td>1,342.96</td>
+      <td>-2.93</td>
+      <td>1,157.89</td>
+      <td>34.47</td>
+    </tr>
+    <tr>
+      <td>GradientBoosting</td>
+      <td>Test</td>
+      <td>1,302.92</td>
+      <td>1,446.44</td>
+      <td>-3.56</td>
+      <td>1,278.60</td>
+      <td>37.73</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>Monthly real seasonality</h3><p class='muted'>Not generated: real_monthly_seasonality_complete_months.csv</p></section><section class='panel'><h3>Weekday performance stability</h3><p class='muted'>Not generated: weekday_performance_stability.csv</p></section><section class='panel'><h3>Complete-month performance</h3><p class='muted'>Not generated: complete_monthly_performance.csv</p></section><section class='panel'><h3>7-day daily forecast</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>forecast_horizon_day</th>
+      <th>jalali_date</th>
+      <th>predicted_real_sales_thousand_toman</th>
+      <th>has_holiday</th>
+      <th>has_nonholiday_event</th>
+      <th>event_count</th>
+      <th>event_titles</th>
+      <th>lower_90pct_approx</th>
+      <th>upper_90pct_approx</th>
+      <th>selected_model</th>
+      <th>forecast_origin_last_observed_date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>1404/01/01</td>
+      <td>2,996.70</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,537.25</td>
+      <td>4,666.56</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>1404/01/02</td>
+      <td>3,102.23</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,642.78</td>
+      <td>4,772.09</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>1404/01/03</td>
+      <td>3,064.21</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,604.77</td>
+      <td>4,734.07</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>1404/01/04</td>
+      <td>2,955.97</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,496.53</td>
+      <td>4,625.83</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>1404/01/05</td>
+      <td>2,766.78</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,307.34</td>
+      <td>4,436.64</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>1404/01/06</td>
+      <td>2,841.56</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,382.12</td>
+      <td>4,511.42</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>1404/01/07</td>
+      <td>2,743.62</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,284.18</td>
+      <td>4,413.48</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>30-day daily forecast</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>forecast_horizon_day</th>
+      <th>jalali_date</th>
+      <th>predicted_real_sales_thousand_toman</th>
+      <th>has_holiday</th>
+      <th>has_nonholiday_event</th>
+      <th>event_count</th>
+      <th>event_titles</th>
+      <th>lower_90pct_approx</th>
+      <th>upper_90pct_approx</th>
+      <th>selected_model</th>
+      <th>forecast_origin_last_observed_date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>1404/01/01</td>
+      <td>2,996.70</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,537.25</td>
+      <td>4,666.56</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>1404/01/02</td>
+      <td>3,102.23</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,642.78</td>
+      <td>4,772.09</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>1404/01/03</td>
+      <td>3,064.21</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,604.77</td>
+      <td>4,734.07</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>1404/01/04</td>
+      <td>2,955.97</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,496.53</td>
+      <td>4,625.83</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>1404/01/05</td>
+      <td>2,766.78</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,307.34</td>
+      <td>4,436.64</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>1404/01/06</td>
+      <td>2,841.56</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,382.12</td>
+      <td>4,511.42</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>1404/01/07</td>
+      <td>2,743.62</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,284.18</td>
+      <td>4,413.48</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>1404/01/08</td>
+      <td>2,924.44</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,465.00</td>
+      <td>4,594.30</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>1404/01/09</td>
+      <td>2,914.12</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,454.67</td>
+      <td>4,583.98</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>1404/01/10</td>
+      <td>2,887.24</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,427.80</td>
+      <td>4,557.10</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>1404/01/11</td>
+      <td>2,861.96</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,402.52</td>
+      <td>4,531.82</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>1404/01/12</td>
+      <td>2,848.53</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,389.09</td>
+      <td>4,518.39</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>1404/01/13</td>
+      <td>2,860.21</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,400.77</td>
+      <td>4,530.07</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>1404/01/14</td>
+      <td>2,862.88</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,403.43</td>
+      <td>4,532.74</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>1404/01/15</td>
+      <td>2,879.91</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,420.47</td>
+      <td>4,549.77</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>1404/01/16</td>
+      <td>2,873.55</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,414.11</td>
+      <td>4,543.41</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>1404/01/17</td>
+      <td>2,867.76</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.31</td>
+      <td>4,537.62</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>1404/01/18</td>
+      <td>2,864.97</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,405.53</td>
+      <td>4,534.83</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>1404/01/19</td>
+      <td>2,865.40</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,405.96</td>
+      <td>4,535.26</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>1404/01/20</td>
+      <td>2,867.81</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.37</td>
+      <td>4,537.67</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>1404/01/21</td>
+      <td>2,868.90</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,409.45</td>
+      <td>4,538.76</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>1404/01/22</td>
+      <td>2,869.76</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,410.31</td>
+      <td>4,539.62</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>1404/01/23</td>
+      <td>2,868.31</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.86</td>
+      <td>4,538.17</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>24</td>
+      <td>1404/01/24</td>
+      <td>2,867.56</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.11</td>
+      <td>4,537.42</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>25</td>
+      <td>1404/01/25</td>
+      <td>2,867.53</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.09</td>
+      <td>4,537.39</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>26</td>
+      <td>1404/01/26</td>
+      <td>2,867.89</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.45</td>
+      <td>4,537.75</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>27</td>
+      <td>1404/01/27</td>
+      <td>2,868.25</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.81</td>
+      <td>4,538.11</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>28</td>
+      <td>1404/01/28</td>
+      <td>2,868.31</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.87</td>
+      <td>4,538.17</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>29</td>
+      <td>1404/01/29</td>
+      <td>2,868.23</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.79</td>
+      <td>4,538.09</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>1404/01/30</td>
+      <td>2,868.01</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>Not in calendar</td>
+      <td>1,408.57</td>
+      <td>4,537.87</td>
+      <td>Baseline_RollingMean7</td>
+      <td>1403/12/30</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>Monthly forecasting model comparison</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>folds</th>
+      <th>MAE</th>
+      <th>RMSE</th>
+      <th>sMAPE_pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SARIMA</td>
+      <td>12</td>
+      <td>6,173.97</td>
+      <td>8,091.07</td>
+      <td>5.73</td>
+    </tr>
+    <tr>
+      <td>ETS</td>
+      <td>12</td>
+      <td>13,323.62</td>
+      <td>20,611.72</td>
+      <td>13.96</td>
+    </tr>
+    <tr>
+      <td>SeasonalNaive</td>
+      <td>12</td>
+      <td>36,538.31</td>
+      <td>36,981.28</td>
+      <td>29.69</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>24-month real sales forecast</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year</th>
+      <th>month</th>
+      <th>month_key</th>
+      <th>month_label</th>
+      <th>expected_days</th>
+      <th>forecast_real_sales</th>
+      <th>lower_estimate</th>
+      <th>upper_estimate</th>
+      <th>selected_model</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1404</td>
+      <td>1</td>
+      <td>140401</td>
+      <td>فروردین 1404</td>
+      <td>31</td>
+      <td>71,767.61</td>
+      <td>60,792.10</td>
+      <td>80,406.35</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>2</td>
+      <td>140402</td>
+      <td>اردیبهشت 1404</td>
+      <td>31</td>
+      <td>62,881.60</td>
+      <td>47,359.89</td>
+      <td>75,098.63</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>3</td>
+      <td>140403</td>
+      <td>خرداد 1404</td>
+      <td>31</td>
+      <td>65,379.51</td>
+      <td>46,369.37</td>
+      <td>80,342.25</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>4</td>
+      <td>140404</td>
+      <td>تیر 1404</td>
+      <td>31</td>
+      <td>67,470.13</td>
+      <td>45,519.12</td>
+      <td>84,747.62</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>5</td>
+      <td>140405</td>
+      <td>مرداد 1404</td>
+      <td>31</td>
+      <td>64,974.88</td>
+      <td>40,432.90</td>
+      <td>84,291.70</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>6</td>
+      <td>140406</td>
+      <td>شهریور 1404</td>
+      <td>31</td>
+      <td>59,619.77</td>
+      <td>32,735.38</td>
+      <td>80,780.28</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>7</td>
+      <td>140407</td>
+      <td>مهر 1404</td>
+      <td>30</td>
+      <td>61,905.13</td>
+      <td>32,866.67</td>
+      <td>84,761.10</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>8</td>
+      <td>140408</td>
+      <td>آبان 1404</td>
+      <td>30</td>
+      <td>56,141.79</td>
+      <td>25,098.37</td>
+      <td>80,575.85</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>9</td>
+      <td>140409</td>
+      <td>آذر 1404</td>
+      <td>30</td>
+      <td>48,963.96</td>
+      <td>16,037.44</td>
+      <td>74,880.20</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>10</td>
+      <td>140410</td>
+      <td>دی 1404</td>
+      <td>30</td>
+      <td>58,629.87</td>
+      <td>23,922.27</td>
+      <td>85,947.98</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>11</td>
+      <td>140411</td>
+      <td>بهمن 1404</td>
+      <td>30</td>
+      <td>54,742.98</td>
+      <td>18,341.34</td>
+      <td>83,394.46</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1404</td>
+      <td>12</td>
+      <td>140412</td>
+      <td>اسفند 1404</td>
+      <td>29</td>
+      <td>52,309.64</td>
+      <td>14,289.36</td>
+      <td>82,235.12</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>1</td>
+      <td>140501</td>
+      <td>فروردین 1405</td>
+      <td>31</td>
+      <td>32,581.25</td>
+      <td>0.00</td>
+      <td>63,728.68</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>2</td>
+      <td>140502</td>
+      <td>اردیبهشت 1405</td>
+      <td>31</td>
+      <td>25,525.57</td>
+      <td>0.00</td>
+      <td>57,848.79</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>3</td>
+      <td>140503</td>
+      <td>خرداد 1405</td>
+      <td>31</td>
+      <td>29,019.44</td>
+      <td>0.00</td>
+      <td>62,477.16</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>4</td>
+      <td>140504</td>
+      <td>تیر 1405</td>
+      <td>31</td>
+      <td>31,683.22</td>
+      <td>0.00</td>
+      <td>66,238.19</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>5</td>
+      <td>140505</td>
+      <td>مرداد 1405</td>
+      <td>31</td>
+      <td>27,696.69</td>
+      <td>0.00</td>
+      <td>63,315.14</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>6</td>
+      <td>140506</td>
+      <td>شهریور 1405</td>
+      <td>31</td>
+      <td>21,413.00</td>
+      <td>0.00</td>
+      <td>58,064.09</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>7</td>
+      <td>140507</td>
+      <td>مهر 1405</td>
+      <td>30</td>
+      <td>24,151.49</td>
+      <td>0.00</td>
+      <td>61,806.90</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>8</td>
+      <td>140508</td>
+      <td>آبان 1405</td>
+      <td>30</td>
+      <td>18,749.61</td>
+      <td>0.00</td>
+      <td>57,383.25</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>9</td>
+      <td>140509</td>
+      <td>آذر 1405</td>
+      <td>30</td>
+      <td>13,546.25</td>
+      <td>0.00</td>
+      <td>53,133.95</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>10</td>
+      <td>140510</td>
+      <td>دی 1405</td>
+      <td>30</td>
+      <td>21,313.23</td>
+      <td>0.00</td>
+      <td>61,832.53</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>11</td>
+      <td>140511</td>
+      <td>بهمن 1405</td>
+      <td>30</td>
+      <td>18,261.76</td>
+      <td>0.00</td>
+      <td>59,691.72</td>
+      <td>SARIMA</td>
+    </tr>
+    <tr>
+      <td>1405</td>
+      <td>12</td>
+      <td>140512</td>
+      <td>اسفند 1405</td>
+      <td>29</td>
+      <td>16,739.33</td>
+      <td>0.00</td>
+      <td>59,060.36</td>
+      <td>SARIMA</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>Top 20 prediction errors</h3><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>year</th>
+      <th>month</th>
+      <th>day</th>
+      <th>weekday</th>
+      <th>has_holiday</th>
+      <th>has_nonholiday_event</th>
+      <th>event_count</th>
+      <th>jalali_date</th>
+      <th>event_titles</th>
+      <th>actual_sales</th>
+      <th>predicted_sales</th>
+      <th>error_pred_minus_actual</th>
+      <th>absolute_error</th>
+      <th>absolute_error_pct</th>
+      <th>direction</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1402</td>
+      <td>12</td>
+      <td>26</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1402/12/26</td>
+      <td>No event</td>
+      <td>6,628.54</td>
+      <td>3,680.52</td>
+      <td>-2,948.02</td>
+      <td>2,948.02</td>
+      <td>44.47</td>
+      <td>Underprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>1</td>
+      <td>28</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/01/28</td>
+      <td>No event</td>
+      <td>1,724.49</td>
+      <td>3,696.95</td>
+      <td>1,972.45</td>
+      <td>1,972.45</td>
+      <td>114.38</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>3</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1403/03/05</td>
+      <td>روز نسیم مهر</td>
+      <td>5,168.71</td>
+      <td>3,306.34</td>
+      <td>-1,862.37</td>
+      <td>1,862.37</td>
+      <td>36.03</td>
+      <td>Underprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>4</td>
+      <td>15</td>
+      <td>6</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/04/15</td>
+      <td>No event</td>
+      <td>1,899.76</td>
+      <td>3,749.58</td>
+      <td>1,849.81</td>
+      <td>1,849.81</td>
+      <td>97.37</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1402</td>
+      <td>12</td>
+      <td>21</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1402/12/21</td>
+      <td>No event</td>
+      <td>2,270.76</td>
+      <td>4,092.61</td>
+      <td>1,821.84</td>
+      <td>1,821.84</td>
+      <td>80.23</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>6</td>
+      <td>30</td>
+      <td>6</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/06/30</td>
+      <td>No event</td>
+      <td>1,716.18</td>
+      <td>3,536.13</td>
+      <td>1,819.96</td>
+      <td>1,819.96</td>
+      <td>106.05</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>3</td>
+      <td>1</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/03/01</td>
+      <td>No event</td>
+      <td>5,175.76</td>
+      <td>3,382.56</td>
+      <td>-1,793.20</td>
+      <td>1,793.20</td>
+      <td>34.65</td>
+      <td>Underprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>12</td>
+      <td>30</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/12/30</td>
+      <td>No event</td>
+      <td>1,477.88</td>
+      <td>3,158.50</td>
+      <td>1,680.62</td>
+      <td>1,680.62</td>
+      <td>113.72</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>3</td>
+      <td>7</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1403/03/07</td>
+      <td>افتتاح اولین دوره مجلس شورای اسلامی</td>
+      <td>1,956.49</td>
+      <td>3,618.95</td>
+      <td>1,662.46</td>
+      <td>1,662.46</td>
+      <td>84.97</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>10</td>
+      <td>13</td>
+      <td>5</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1403/10/13</td>
+      <td>ابلاغ پیام امام خمینی به گورباچف</td>
+      <td>1,829.68</td>
+      <td>3,470.26</td>
+      <td>1,640.58</td>
+      <td>1,640.58</td>
+      <td>89.66</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>4</td>
+      <td>14</td>
+      <td>5</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1403/04/14</td>
+      <td>روز شهرداری و دهیاری</td>
+      <td>5,002.21</td>
+      <td>3,392.14</td>
+      <td>-1,610.07</td>
+      <td>1,610.07</td>
+      <td>32.19</td>
+      <td>Underprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>1</td>
+      <td>4</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1403/01/04</td>
+      <td>عید نوروز</td>
+      <td>2,953.25</td>
+      <td>4,495.09</td>
+      <td>1,541.85</td>
+      <td>1,541.85</td>
+      <td>52.21</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>7</td>
+      <td>29</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/07/29</td>
+      <td>No event</td>
+      <td>2,051.57</td>
+      <td>3,590.00</td>
+      <td>1,538.43</td>
+      <td>1,538.43</td>
+      <td>74.99</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>3</td>
+      <td>29</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/03/29</td>
+      <td>No event</td>
+      <td>5,184.19</td>
+      <td>3,675.78</td>
+      <td>-1,508.40</td>
+      <td>1,508.40</td>
+      <td>29.10</td>
+      <td>Underprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>3</td>
+      <td>19</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/03/19</td>
+      <td>No event</td>
+      <td>2,157.21</td>
+      <td>3,550.96</td>
+      <td>1,393.74</td>
+      <td>1,393.74</td>
+      <td>64.61</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>5</td>
+      <td>13</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/05/13</td>
+      <td>No event</td>
+      <td>2,313.50</td>
+      <td>3,679.49</td>
+      <td>1,365.99</td>
+      <td>1,365.99</td>
+      <td>59.04</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>8</td>
+      <td>8</td>
+      <td>3</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1403/08/08</td>
+      <td>روز پدافند غیرعامل</td>
+      <td>4,992.02</td>
+      <td>3,633.63</td>
+      <td>-1,358.39</td>
+      <td>1,358.39</td>
+      <td>27.21</td>
+      <td>Underprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>9</td>
+      <td>28</td>
+      <td>4</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/09/28</td>
+      <td>No event</td>
+      <td>1,991.72</td>
+      <td>3,336.17</td>
+      <td>1,344.44</td>
+      <td>1,344.44</td>
+      <td>67.50</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>12</td>
+      <td>2</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/12/02</td>
+      <td>No event</td>
+      <td>1,848.35</td>
+      <td>3,172.12</td>
+      <td>1,323.77</td>
+      <td>1,323.77</td>
+      <td>71.62</td>
+      <td>Overprediction</td>
+    </tr>
+    <tr>
+      <td>1403</td>
+      <td>10</td>
+      <td>29</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1403/10/29</td>
+      <td>No event</td>
+      <td>2,231.54</td>
+      <td>3,551.88</td>
+      <td>1,320.35</td>
+      <td>1,320.35</td>
+      <td>59.17</td>
+      <td>Overprediction</td>
+    </tr>
+  </tbody>
+</table></section><section class='panel'><h3>Data quality by year</h3><p class='muted'>Not generated: data_quality_summary.csv</p></section>
+    </div>
+
+    <h2>Monthly forecasting report</h2>
+
+    <section class='panel'><h3>Monthly forecasting report</h3><pre class='report-text'>MONTHLY SALES FORECAST REPORT
+=======================================================
+
+TARGET
+Real monthly sales in thousand toman, at constant 1400 prices.
+
+DATA COVERAGE
+Total calendar months: 84
+Complete contiguous months: 84
+Training period: 1397/01 to 1403/12
+
+MODEL SELECTION
+Selected model: SARIMA
+Backtest folds: 12
+MAE: 6173.97
+RMSE: 8091.07
+sMAPE: 5.73%
+
+MODEL COMPARISON
+SARIMA: MAE=6173.97, RMSE=8091.07, sMAPE=5.73%
+ETS: MAE=13323.62, RMSE=20611.72, sMAPE=13.96%
+SeasonalNaive: MAE=36538.31, RMSE=36981.28, sMAPE=29.69%
+
+FORECAST
+Forecast horizon: 24 months
+Forecast total: 1005467.72
+Average monthly forecast: 41894.49
+
+IMPORTANT LIMITATIONS
+- Forecasts are in real prices at the 1400 price level.
+- These are not nominal future toman values.
+- Uncertainty ranges are approximate, not formal confidence intervals.
+- Historical model performance does not guarantee future accuracy.
+- Incomplete months were excluded from model training.
+- No missing historical month was interpolated.</pre></section>
+
+    <h2>Charts and diagnostics</h2>
+
+    <div class="grid">
+        <section class='panel'><h3>Actual vs predicted daily sales</h3><img src='best_model_actual_vs_predicted.png' alt='Actual vs predicted daily sales'></section><section class='panel'><h3>Daily prediction error distribution</h3><img src='best_model_error_distribution.png' alt='Daily prediction error distribution'></section><section class='panel'><h3>Daily model test period</h3><img src='best_model_test_timeline.png' alt='Daily model test period'></section><section class='panel'><h3>30-day recursive daily forecast</h3><img src='recursive_sales_forecast_30_days.png' alt='30-day recursive daily forecast'></section><section class='panel'><h3>24-month monthly sales forecast</h3><img src='monthly_forecast_24_months.png' alt='24-month monthly sales forecast'></section><section class='panel'><h3>Historical Monthly Real Sales Trend</h3><img src='monthly_real_sales_trend.png' alt='Historical Monthly Real Sales Trend'></section><section class='panel'><h3>Month-over-Month Sales Growth</h3><img src='monthly_sales_growth.png' alt='Month-over-Month Sales Growth'></section><section class='panel'><h3>Monthly Sales Comparison by Year</h3><img src='monthly_sales_year_comparison.png' alt='Monthly Sales Comparison by Year'></section>
+    </div>
+
+    <div class="notice">
+        <strong>Forecast interpretation:</strong>
+        Monthly forecasts are based on the latest contiguous
+        sequence of complete months available in the source data.
+        They are historical forecasts and should not be interpreted
+        as current forecasts unless the underlying sales data has
+        been updated. Forecast ranges are approximate and are not
+        guaranteed confidence intervals.
+    </div>
+
+    <footer>
+        Daily and monthly real sales are expressed in thousand toman
+        at the purchasing power of the year 1400.
+
+        Daily recursive forecasts and monthly forecasts use
+        different forecasting procedures.
+
+        Model performance metrics describe historical backtesting
+        results and do not guarantee future accuracy.
+    </footer>
+
+</main>
+
+</body>
+</html>
