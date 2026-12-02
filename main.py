@@ -142,13 +142,13 @@ def load_calendar_data():
     return calendar
 
 
-def prepare_data():
+def prepare_data(sales_file=None, cpi_file=None):
     # ========================================================
     # LOAD SOURCE DATA
     # ========================================================
 
-    sales = load_sales_data()
-    cpi = load_cpi_data()
+    sales = load_sales_data(sales_file) if sales_file is not None else load_sales_data()
+    cpi = load_cpi_data(cpi_file) if cpi_file is not None else load_cpi_data()
 
     sales = add_real_sales(sales, cpi)
 
@@ -3216,84 +3216,78 @@ footer {{
 # ============================================================
 # MAIN
 # ============================================================
-def main():
+
+
+def main(sales_file=None, cpi_file=None, output_dir=None):
     """
     Main execution function.
     Runs the complete Smart Retail Analytics pipeline.
     """
 
+    global OUTPUT_DIR
+
+    if output_dir is not None:
+        OUTPUT_DIR = Path(output_dir)
+        OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
     print("\n" + "=" * 70)
     print("SMART RETAIL ANALYTICS - STARTING")
     print("=" * 70)
 
-    # --------------------------------------------------------
     # 1. Prepare data
-    # --------------------------------------------------------
-    print("\n[1/5] Preparing sales and calendar data...")
+    print("\n[1/6] Preparing sales and calendar data...")
 
-    df, calendar = prepare_data()
+    df, calendar = prepare_data(
+        sales_file=sales_file,
+        cpi_file=cpi_file,
+    )
 
     print("Data preparation completed.")
 
-    # --------------------------------------------------------
     # 2. Run regression and machine learning
-    # --------------------------------------------------------
-    print("\n[2/5] Running regression and machine learning...")
+    print("\n[2/6] Running regression and machine learning...")
 
     run_regression_and_ml(df, calendar)
 
     print("Regression and machine learning completed.")
 
-    # --------------------------------------------------------
     # 3. Run monthly forecasting
-    # --------------------------------------------------------
-    print("\n[3/5] Running monthly forecasting...")
+    print("\n[3/6] Running monthly forecasting...")
 
-    monthly_results = run_monthly_forecasting(
-        df,
-        OUTPUT_DIR,
-    )
+    monthly_results = run_monthly_forecasting(df, OUTPUT_DIR)
 
     print("Monthly forecasting completed.")
 
-    # --------------------------------------------------------
     # 4. Generate business recommendations
-    # --------------------------------------------------------
-    print("\n[4/5] Generating business recommendations...")
+    print("\n[4/6] Generating business recommendations...")
 
     recommendations = generate_business_recommendations(OUTPUT_DIR)
 
-    print(f"Business recommendations generated: " f"{len(recommendations)}")
-    # --------------------------------------------------------
+    print(f"Business recommendations generated: {len(recommendations)}")
+
     # 5. Generate business performance scorecard
-    # --------------------------------------------------------
     print("\n[5/6] Generating business performance scorecard...")
 
     scorecard = generate_business_scorecard(OUTPUT_DIR)
 
-    print(f"Business performance scorecard generated: " f"{len(scorecard)} metrics")
+    print(f"Business performance scorecard generated: {len(scorecard)} metrics")
 
-    # --------------------------------------------------------
     # 6. Generate management dashboard
-    # --------------------------------------------------------
     print("\n[6/6] Generating management dashboard...")
-    # --------------------------------------------------------
-    # 5. Generate management dashboard
-    # --------------------------------------------------------
-    print("\n[5/5] Generating management dashboard...")
 
     generate_management_dashboard()
 
     print("Dashboard generation completed.")
 
-    # --------------------------------------------------------
-    # Finish
-    # --------------------------------------------------------
     print("\n" + "=" * 70)
     print("ALL ANALYSES COMPLETED SUCCESSFULLY")
     print("=" * 70)
 
     print(f"\nOutput directory: {OUTPUT_DIR}")
+
+
+if __name__ == "__main__":
+    main()
 
 
 if __name__ == "__main__":

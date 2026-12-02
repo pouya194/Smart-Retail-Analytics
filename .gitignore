@@ -27,6 +27,7 @@ Thumbs.db
 
 # Generated analysis outputs
 /outputs/
+/outputs_demo/
 /*.png
 /*.csv
 

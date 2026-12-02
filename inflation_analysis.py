@@ -7,11 +7,26 @@ BASE_DIR = Path(__file__).resolve().parent
 CPI_FILE = BASE_DIR / "data" / "economic" / "cpi_sci.parquet"
 
 
-def load_cpi_data():
-    cpi = pd.read_parquet(CPI_FILE)
+def load_cpi_data(file_path=CPI_FILE):
+    file_path = Path(file_path)
 
-    cpi = cpi[["year", "month", "cpi_index"]].copy()
+    if not file_path.exists():
+        raise FileNotFoundError(f"CPI file not found: {file_path}")
 
+    cpi = pd.read_parquet(file_path)
+
+    required_columns = ["year", "month", "cpi_index"]
+
+    missing_columns = [
+        column for column in required_columns if column not in cpi.columns
+    ]
+
+    if missing_columns:
+        raise ValueError(f"CPI file is missing required columns: {missing_columns}")
+
+    cpi = cpi[required_columns].copy()
+
+    cpi["year"] = cpi["year"].astype(int)
     cpi["month"] = cpi["month"].astype(int)
 
     cpi = cpi.rename(columns={"cpi_index": "cpi"})

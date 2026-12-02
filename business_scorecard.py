@@ -114,7 +114,7 @@ def _risk_score(growth):
 # ============================================================
 
 
-def _load_monthly_data():
+def _load_monthly_data(file_path=MONTHLY_FILE):
 
     if not MONTHLY_FILE.exists():
         raise FileNotFoundError(f"Monthly history file not found: {MONTHLY_FILE}")
@@ -171,13 +171,15 @@ def _load_monthly_data():
 # ============================================================
 
 
-def _load_forecast_metrics():
+def _load_forecast_metrics(file_path=METRICS_FILE):
 
-    if not METRICS_FILE.exists():
+    file_path = Path(file_path)
+
+    if not file_path.exists():
         return None, None
 
     metrics = pd.read_csv(
-        METRICS_FILE,
+        file_path,
         encoding="utf-8-sig",
     )
 
@@ -438,7 +440,7 @@ def generate_business_scorecard(
     print("BUSINESS PERFORMANCE SCORECARD")
     print("=" * 65)
 
-    monthly = _load_monthly_data()
+    monthly = _load_monthly_data(output_dir / MONTHLY_FILE.name)
 
     complete = monthly[
         monthly["is_complete"]
@@ -467,7 +469,7 @@ def generate_business_scorecard(
     # 3. Forecast reliability
     # --------------------------------------------------------
 
-    best_model, best_smape = _load_forecast_metrics()
+    best_model, best_smape = _load_forecast_metrics(output_dir / METRICS_FILE.name)
 
     forecast_score = _forecast_score(best_smape)
 
